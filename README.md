@@ -1,11 +1,15 @@
 # Parda: releases
 
-**[Download Parda 2.1.1 for Windows](https://raw.githubusercontent.com/basitalikhatri98/parda-releases/main/Parda_2.1.1_x64-setup.exe)**
+**[Download Parda 2.5.0 for Windows](https://raw.githubusercontent.com/basitalikhatri98/parda-releases/main/Parda_2.5.0_x64-setup.exe)**
 
-**[Download Parda 2.4.0 for Android](https://raw.githubusercontent.com/basitalikhatri98/parda-releases/main/Parda_2.4.0.apk)** (Android 7 or newer)
+**[Download Parda 2.5.0 for Android](https://raw.githubusercontent.com/basitalikhatri98/parda-releases/main/Parda_2.5.0.apk)** (Android 7 or newer)
+
+**[Download Parda 2.5.0 for an older TV](https://raw.githubusercontent.com/basitalikhatri98/parda-releases/main/Parda_TV_2.5.0.apk)** (small, for TVs with little memory)
 
 1. Open the downloaded file. Windows may show "Windows protected your PC", because the app is not from a paid publisher: choose **More info**, then **Run anyway**.
 2. Follow the installer. Parda opens and asks for your own playlist link.
 3. That is all. New versions install by themselves.
 
-This repository holds only signed installers and the update file `latest.json`. It contains no playlists and no accounts.
+On Android, open the downloaded file and allow the installation. New versions download by themselves on Wi-Fi. Where Android wants it, you confirm them once.
+
+This repository holds only signed installers and the update files `latest.json` and `android.json`. It contains no playlists and no accounts.

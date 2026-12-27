@@ -1,11 +1,11 @@
 {
-    "version":  "2.1.1",
-    "notes":  "Parda now stays in the tray when you close it.",
-    "pub_date":  "2026-12-26T10:25:54Z",
+    "version":  "2.5.0",
+    "notes":  "A small app for older TVs, many more options when your phone steers the TV or the computer, and updates that install by themselves where the device allows it.",
+    "pub_date":  "2026-12-27T21:43:28Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRT2dlbStqQ3VrY0kwdFM2SkVxTG5wczFEUDc4dThXRk42aWxzNHNaT1lXUXZ3ZnFMOG5tMlZPa1UvV1d5N3BiSC9rbHJHWTMyM2hDMk1hRWw2amlpWGRLYUVFTUVHMXdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjgwNzUzCWZpbGU6UGFyZGFfMi4xLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuMS4xClRxTHpDM2R3VXoySTRIbWpmSkhwQmVqUmZJTWEzU2hOVHgvM3dUbGJGWUVER0MrT2VOMHFzMkZ4QVJOMlN1cnN6bWY0VEhiUTdhRGFMZ1R3YnFBcEJ3PT0K",
-                                             "url":  "https://raw.githubusercontent.com/basitalikhatri98/parda-releases/main/Parda_2.1.1_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRT2dlbStqQ3VrY0ptUy9lc0dvT0Z3aU9aQ3g0RnVCZ0JnNlRlRm1ycTBwMkU2Nm1zMWx0VTZjZk1iSmVIYVNhV1pJV1liU1c1eXNTSzBUK1RKNEl1MFFKQXdwKzM0R0E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDA3ODAzCWZpbGU6UGFyZGFfMi41LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuNS4wCm9XbHphdUU5OHV1QUZ3QVI1S1JPTE03Q28zeWtsdmNiek1iSEZmOHZpWFFjWExrS1lUb0tiWFllT05jcHNMRzhOMjhvc0NsWTNocDVMS2VBblQ0QkN3PT0K",
+                                             "url":  "https://raw.githubusercontent.com/basitalikhatri98/parda-releases/main/Parda_2.5.0_x64-setup.exe"
                                          }
                   }
 }

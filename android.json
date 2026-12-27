@@ -1,8 +1,13 @@
 {
-  "version": "2.4.0",
-  "notes": "Your phone is now a remote for the TV and the computer, films continue on another screen, downloads of the computer play at home without internet, plus Skip intro and requests for downloads.",
-  "pub_date": "2026-12-27T20:35:52.141Z",
-  "url": "https://raw.githubusercontent.com/basitalikhatri98/parda-releases/main/Parda_2.4.0.apk",
-  "sha256": "59190f7059c41a813139bae072ce6ec56e4b22d291c54b3aae6d21ad6670dc55",
-  "size": 41640638
+  "version": "2.5.0",
+  "notes": "A small app for older TVs, many more options when your phone steers the TV or the computer, and updates that install by themselves where the device allows it.",
+  "pub_date": "2026-12-27T21:43:26.372Z",
+  "url": "https://raw.githubusercontent.com/basitalikhatri98/parda-releases/main/Parda_2.5.0.apk",
+  "sha256": "9d0c5fd600dc94246da448e0da6896c4eba93d5b182b175b6b09941305fbb61d",
+  "size": 41698836,
+  "light": {
+    "url": "https://raw.githubusercontent.com/basitalikhatri98/parda-releases/main/Parda_TV_2.5.0.apk",
+    "sha256": "4645ae6adfe07f6001a8038cd84abee8a77ef06ae3359ec413a6be71b036a60a",
+    "size": 22835821
+  }
 }

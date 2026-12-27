@@ -2,7 +2,7 @@
 
 **[Download Parda 2.1.1 for Windows](https://raw.githubusercontent.com/basitalikhatri98/parda-releases/main/Parda_2.1.1_x64-setup.exe)**
 
-**[Download Parda 2.3.0 for Android](https://raw.githubusercontent.com/basitalikhatri98/parda-releases/main/Parda_2.3.0.apk)** (Android 7 or newer)
+**[Download Parda 2.4.0 for Android](https://raw.githubusercontent.com/basitalikhatri98/parda-releases/main/Parda_2.4.0.apk)** (Android 7 or newer)
 
 1. Open the downloaded file. Windows may show "Windows protected your PC", because the app is not from a paid publisher: choose **More info**, then **Run anyway**.
 2. Follow the installer. Parda opens and asks for your own playlist link.

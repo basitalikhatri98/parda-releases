@@ -1,13 +1,19 @@
 {
-  "version": "2.5.0",
-  "notes": "A small app for older TVs, many more options when your phone steers the TV or the computer, and updates that install by themselves where the device allows it.",
-  "pub_date": "2026-12-27T21:43:26.372Z",
-  "url": "https://raw.githubusercontent.com/basitalikhatri98/parda-releases/main/Parda_2.5.0.apk",
-  "sha256": "9d0c5fd600dc94246da448e0da6896c4eba93d5b182b175b6b09941305fbb61d",
-  "size": 41698836,
+  "version": "2.6.0",
+  "notes": "TVs with Android 5 and 6 now work by themselves: a phone or computer is needed only once, to sign in. Films, live TV and control from the phone no longer need the computer.",
+  "pub_date": "2026-12-28T00:42:08.471Z",
+  "url": "https://raw.githubusercontent.com/basitalikhatri98/parda-releases/main/Parda_2.6.0.apk",
+  "sha256": "0b7aefe221e5b6f5bda0bf6e2ba449e5f8f3edbdf5967cd4bd863ba9ea50a1c1",
+  "size": 41707932,
   "light": {
-    "url": "https://raw.githubusercontent.com/basitalikhatri98/parda-releases/main/Parda_TV_2.5.0.apk",
-    "sha256": "4645ae6adfe07f6001a8038cd84abee8a77ef06ae3359ec413a6be71b036a60a",
-    "size": 22835821
+    "url": "https://raw.githubusercontent.com/basitalikhatri98/parda-releases/main/Parda_TV_2.6.0.apk",
+    "sha256": "b5fab1890cce671204caafb2d2fd093fb797321c954150aa016616b8f2521d0f",
+    "size": 22844918
+  },
+  "old": {
+    "version": "2.0.0",
+    "url": "https://raw.githubusercontent.com/basitalikhatri98/parda-releases/main/Parda_Old_TV_2.0.0.apk",
+    "sha256": "0420b511bb4d7b40e5b233ca1e852385f057a8a7a77610ad320e646aada973f5",
+    "size": 212930
   }
 }

@@ -1,19 +1,19 @@
 {
-  "version": "2.6.0",
-  "notes": "TVs with Android 5 and 6 now work by themselves: a phone or computer is needed only once, to sign in. Films, live TV and control from the phone no longer need the computer.",
-  "pub_date": "2026-12-28T00:42:08.471Z",
-  "url": "https://raw.githubusercontent.com/basitalikhatri98/parda-releases/main/Parda_2.6.0.apk",
-  "sha256": "0b7aefe221e5b6f5bda0bf6e2ba449e5f8f3edbdf5967cd4bd863ba9ea50a1c1",
-  "size": 41707932,
+  "version": "2.7.0",
+  "notes": "Volume and brightness with a finger, a screen lock, news about new episodes on the phone, names and pictures of episodes, a button for a wrong language, and Hindi sound for dubbed titles.",
+  "pub_date": "2026-12-29T19:41:50.229Z",
+  "url": "https://raw.githubusercontent.com/basitalikhatri98/parda-releases/main/Parda_2.7.0.apk",
+  "sha256": "c2713121190fa355d4ad723625017f6a2f29aa1bebee683c16d5a019c962c95a",
+  "size": 41747596,
   "light": {
-    "url": "https://raw.githubusercontent.com/basitalikhatri98/parda-releases/main/Parda_TV_2.6.0.apk",
-    "sha256": "b5fab1890cce671204caafb2d2fd093fb797321c954150aa016616b8f2521d0f",
-    "size": 22844918
+    "url": "https://raw.githubusercontent.com/basitalikhatri98/parda-releases/main/Parda_TV_2.7.0.apk",
+    "sha256": "1f2fbbed7a68be8f003ec1b04a4303fd36e0c061f6e7247ce8c080b3f9121b81",
+    "size": 22884580
   },
   "old": {
-    "version": "2.0.0",
-    "url": "https://raw.githubusercontent.com/basitalikhatri98/parda-releases/main/Parda_Old_TV_2.0.0.apk",
-    "sha256": "0420b511bb4d7b40e5b233ca1e852385f057a8a7a77610ad320e646aada973f5",
-    "size": 212930
+    "version": "2.1.0",
+    "url": "https://raw.githubusercontent.com/basitalikhatri98/parda-releases/main/Parda_Old_TV_2.1.0.apk",
+    "sha256": "8d4fe9989f6d12515eb4d042d8d2220740d009cba4833736d3b1766e4fc6d640",
+    "size": 229058
   }
 }

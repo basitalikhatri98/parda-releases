@@ -1,19 +1,19 @@
 {
-  "version": "2.7.0",
-  "notes": "Volume and brightness with a finger, a screen lock, news about new episodes on the phone, names and pictures of episodes, a button for a wrong language, and Hindi sound for dubbed titles.",
-  "pub_date": "2026-12-29T19:41:50.229Z",
-  "url": "https://raw.githubusercontent.com/basitalikhatri98/parda-releases/main/Parda_2.7.0.apk",
-  "sha256": "c2713121190fa355d4ad723625017f6a2f29aa1bebee683c16d5a019c962c95a",
-  "size": 41747596,
+  "version": "2.8.0",
+  "notes": "Better search and top lists with ratings from IMDb, hidden gems and trending titles, football matches with their channels, film series in order, downloads on every device, Send to, and a What's wrong button.",
+  "pub_date": "2026-12-29T23:35:40.993Z",
+  "url": "https://raw.githubusercontent.com/basitalikhatri98/parda-releases/main/Parda_2.8.0.apk",
+  "sha256": "f85e0323570b176b11818d2dd654bfde21a4a99747e8a6791584597ad40e2e38",
+  "size": 43526035,
   "light": {
-    "url": "https://raw.githubusercontent.com/basitalikhatri98/parda-releases/main/Parda_TV_2.7.0.apk",
-    "sha256": "1f2fbbed7a68be8f003ec1b04a4303fd36e0c061f6e7247ce8c080b3f9121b81",
-    "size": 22884580
+    "url": "https://raw.githubusercontent.com/basitalikhatri98/parda-releases/main/Parda_TV_2.8.0.apk",
+    "sha256": "47e871403d7e6eb0cb21492eef4264184033bded9ee1e5b8cc4aafe24287c35c",
+    "size": 24663017
   },
   "old": {
-    "version": "2.1.0",
-    "url": "https://raw.githubusercontent.com/basitalikhatri98/parda-releases/main/Parda_Old_TV_2.1.0.apk",
-    "sha256": "8d4fe9989f6d12515eb4d042d8d2220740d009cba4833736d3b1766e4fc6d640",
-    "size": 229058
+    "version": "2.2.0",
+    "url": "https://raw.githubusercontent.com/basitalikhatri98/parda-releases/main/Parda_Old_TV_2.2.0.apk",
+    "sha256": "65f76b470a2cc4ba1025a276de90ddbfd5caddef13e03d76999bd6ff6b60d2cb",
+    "size": 584876
   }
 }

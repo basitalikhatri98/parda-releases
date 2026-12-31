@@ -1,19 +1,19 @@
 {
-  "version": "2.9.0",
-  "notes": "Channels start more reliably and closer to live, with rewind on old TVs and full control from your phone. A Problems page, Test this TV, and a lighter copy by itself when the picture keeps stopping.",
-  "pub_date": "2026-12-30T18:41:54.427Z",
-  "url": "https://raw.githubusercontent.com/basitalikhatri98/parda-releases/main/Parda_2.9.0.apk",
-  "sha256": "6207c0f2cccf23a80a56a84d3a67f53dd73a7f8bc7178fb825fb69a3fc6d07bf",
-  "size": 43548533,
+  "version": "2.10.0",
+  "notes": "Songs on Windows, phone and TV: it goes on where it stopped, Your mix, bass and clear voice, a widget, and a cross to close. Smoother live TV.",
+  "pub_date": "2026-12-31T20:53:52.995Z",
+  "url": "https://raw.githubusercontent.com/basitalikhatri98/parda-releases/main/Parda_2.10.0.apk",
+  "sha256": "1b38939bbed08bc1dbc4b651497113de9da96d5210d624bef7521e3f20736281",
+  "size": 45264177,
   "light": {
-    "url": "https://raw.githubusercontent.com/basitalikhatri98/parda-releases/main/Parda_TV_2.9.0.apk",
-    "sha256": "ca0d2a8b4fd48c8c9d597950bb974f4e7bb99c24087be426191c998828c5959d",
-    "size": 24685519
+    "url": "https://raw.githubusercontent.com/basitalikhatri98/parda-releases/main/Parda_TV_2.10.0.apk",
+    "sha256": "8e5d938bdde57640d43ebbaa9a8277f39c302ec224ae52a3138e83af26161d5c",
+    "size": 26401159
   },
   "old": {
-    "version": "2.3.0",
-    "url": "https://raw.githubusercontent.com/basitalikhatri98/parda-releases/main/Parda_Old_TV_2.3.0.apk",
-    "sha256": "426d931a732273d803733564acdcb0c5c6b3a85d35770540f2d79e19a485b4b7",
-    "size": 611726
+    "version": "2.4.0",
+    "url": "https://raw.githubusercontent.com/basitalikhatri98/parda-releases/main/Parda_Old_TV_2.4.0.apk",
+    "sha256": "8c5d012a26991dfccb17ea03b704074c3fe1239e49cd2111d791927b47cdae15",
+    "size": 614007
   }
 }

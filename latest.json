@@ -1,11 +1,11 @@
 {
-    "version":  "2.9.0",
-    "notes":  "Channels start more reliably and closer to live, with rewind on old TVs and full control from your phone. A Problems page, Test this TV, and a lighter copy by itself when the picture keeps stopping.",
-    "pub_date":  "2026-12-30T18:41:58Z",
+    "version":  "2.10.0",
+    "notes":  "Songs on Windows, phone and TV: it goes on where it stopped, Your mix, bass and clear voice, a widget, and a cross to close. Smoother live TV.",
+    "pub_date":  "2026-12-31T20:53:58Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRT2dlbStqQ3VrY085dm9JV0hUSDFoSG5kd1cyZForSHNsbW1LVHdrNVdnT2V5Zmt2RUxVVnR6ZXFZcEtOQlJFOEl4K0JSWFZ5NVp2TkdZbVBQMjZ5ZFhkaEJSbGpQandNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjU2MTEyCWZpbGU6UGFyZGFfMi45LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjIuOS4wCiszQ0dQblNXYThnclVPdXZHN2ZwZndBN0duMWRmWlliK0ZmMkVnaUJIMTRsZnAxTWtIeDNiR2lPUWR2S0FYb0F0NkYwTUhVTjlUZmJmMW9UVktXbER3PT0K",
-                                             "url":  "https://raw.githubusercontent.com/basitalikhatri98/parda-releases/main/Parda_2.9.0_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRT2dlbStqQ3VrY08rTzRPZTRpQnlYVDFOWWdUTkFCUkVucTVLWkZTR1VHalhRaWtlQjNJbVUrdnVxYmQ0YXNFMlVOZnA0Wm0zdHZXaGZNRnhzSFZZd0VFS0tDUFZOeGc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzUwNDI5CWZpbGU6UGFyZGFfMi4xMC4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoyLjEwLjAKVDg2THE0NFpxMFJoS1pON1hZM0FWby9wd3h2U2p5ME1IcXhWbEhXOGZFVURrQmdmbzBQVnhocVhWMUVqU3ZBQW5lMFdtSmk0SVhtMS9Ca3YzeEhNRHc9PQo=",
+                                             "url":  "https://raw.githubusercontent.com/basitalikhatri98/parda-releases/main/Parda_2.10.0_x64-setup.exe"
                                          }
                   }
 }

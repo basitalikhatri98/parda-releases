@@ -1,8 +1,8 @@
 {
-  "version": "2.9.1",
-  "notes": "Songs: one search, a strip at the bottom, and playing with the phone locked.",
-  "pub_date": "2026-12-31T16:15:04.984Z",
-  "url": "https://raw.githubusercontent.com/basitalikhatri98/parda-releases/songs/Parda_Songs_2.9.1.apk",
-  "sha256": "011c173380305c2b8c240e1bda2148c85ae2052ab48feaa594245d39a6e5ca7c",
-  "size": 45242036
+  "version": "2.10.0",
+  "notes": "Songs on Windows, phone and TV: it goes on where it stopped, Your mix, bass and clear voice, a widget, and a cross to close. Smoother live TV.",
+  "pub_date": "2026-12-31T20:53:52.995Z",
+  "url": "https://raw.githubusercontent.com/basitalikhatri98/parda-releases/songs/Parda_Songs_2.10.0.apk",
+  "sha256": "1b38939bbed08bc1dbc4b651497113de9da96d5210d624bef7521e3f20736281",
+  "size": 45264177
 }

@@ -1,5 +1,3 @@
-# Parda with songs
+# Moved
 
-A personal build. It is not a release of Parda; those are on the branch `main`.
-
-It uses [NewPipeExtractor](https://github.com/TeamNewPipe/NewPipeExtractor) (GPL-3.0).
+Songs is a normal part of Parda since 2.10.0, see the branch `main`. This branch only brings the last separate copy there.

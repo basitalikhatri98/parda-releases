@@ -1,6 +1,6 @@
 # Parda: releases
 
-**[Download Parda 2.11.0 for Windows](https://raw.githubusercontent.com/basitalikhatri98/parda-releases/main/Parda_2.11.0_x64-setup.exe)**
+**[Download Parda 2.12.0 for Windows](https://raw.githubusercontent.com/basitalikhatri98/parda-releases/main/Parda_2.12.0_x64-setup.exe)**
 
 **[Download Parda 2.12.0 for Android](https://raw.githubusercontent.com/basitalikhatri98/parda-releases/main/Parda_2.12.0.apk)** (Android 7 or newer)
 
@@ -16,4 +16,3 @@ On Android, open the downloaded file and allow the installation. New versions do
 
 This repository holds only signed installers and the update files `latest.json` and `android.json`. It contains no playlists and no accounts.
 
-Songs are found with [NewPipeExtractor](https://github.com/TeamNewPipe/NewPipeExtractor/tree/v0.27.3) (GPL-3.0).

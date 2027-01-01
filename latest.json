@@ -1,11 +1,11 @@
 {
-    "version":  "2.11.0",
-    "notes":  "Simpler menu, Settings, Home and film pages. Faster, with far less memory. Songs go on when YouTube says no, and your own MP3 files play too. Many small fixes.",
-    "pub_date":  "2027-01-01T00:44:21Z",
+    "version":  "2.12.0",
+    "notes":  "A new look: a simpler player with named buttons, Settings you can search, and clearer windows and messages. The Songs tab is gone.",
+    "pub_date":  "2027-01-01T12:29:44Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRT2dlbStqQ3VrY08vYlk2bjhNR0tJaldoUjY3WEZrcEx4ZzFzNGFGNVFKbTRJRjRpME52YVpUZG5tY09QVzRaTG00bmlCK0FPZmV5WHdqU3NNdFlzc3hjU3BDdDJZbFFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzY0MjU2CWZpbGU6UGFyZGFfMi4xMS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoyLjExLjAKNmxMYkRBVVdWcExZSm9SUmZoTUZTRkFVeXd4eDgvNlFrUW5NVk1BVDM1bTJjT2ZHL1J6OHlCT1RLNmhzNG8vKzBIS05lVndyT3pIdlVXN0t2NWJSQWc9PQo=",
-                                             "url":  "https://raw.githubusercontent.com/basitalikhatri98/parda-releases/main/Parda_2.11.0_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRT2dlbStqQ3VrY0tWRytMelcxMWNiZUxpcVd5MHRmY1RKTEhmSk9wU2pYSUI4MW1qdkNNRCtLSlpnY2l0b21VeUsxN1JwY2tSWCtOa3BnWjNQOWFod29tcElTV0F0NmdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODA2NTMzCWZpbGU6UGFyZGFfMi4xMi4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoyLjEyLjAKdWhlVVQzOHAvRG9ITCtpVmxlbWFLekd3S2RDNE9vRFBONmt5UkxzM3UzSVlrQWx6aTlGNUxiOUdqYkdXNjNzbk5qUmVka0RKK3liN250SjY1WVNYQmc9PQo=",
+                                             "url":  "https://raw.githubusercontent.com/basitalikhatri98/parda-releases/main/Parda_2.12.0_x64-setup.exe"
                                          }
                   }
 }

@@ -1,19 +1,19 @@
 {
-  "version": "2.10.0",
-  "notes": "Songs on Windows, phone and TV: it goes on where it stopped, Your mix, bass and clear voice, a widget, and a cross to close. Smoother live TV.",
-  "pub_date": "2026-12-31T20:53:52.995Z",
-  "url": "https://raw.githubusercontent.com/basitalikhatri98/parda-releases/main/Parda_2.10.0.apk",
-  "sha256": "1b38939bbed08bc1dbc4b651497113de9da96d5210d624bef7521e3f20736281",
-  "size": 45264177,
+  "version": "2.11.0",
+  "notes": "Simpler menu, Settings, Home and film pages. Faster, with far less memory. Songs go on when YouTube says no, and your own MP3 files play too. Many small fixes.",
+  "pub_date": "2027-01-01T00:44:18.931Z",
+  "url": "https://raw.githubusercontent.com/basitalikhatri98/parda-releases/main/Parda_2.11.0.apk",
+  "sha256": "4ff54aaadd3a781469b7d3232aff47ec995ab8ca4ed3a5318be66d922c6ec2f7",
+  "size": 45279398,
   "light": {
-    "url": "https://raw.githubusercontent.com/basitalikhatri98/parda-releases/main/Parda_TV_2.10.0.apk",
-    "sha256": "8e5d938bdde57640d43ebbaa9a8277f39c302ec224ae52a3138e83af26161d5c",
-    "size": 26401159
+    "url": "https://raw.githubusercontent.com/basitalikhatri98/parda-releases/main/Parda_TV_2.11.0.apk",
+    "sha256": "9fa8df7bb2781b5ac44cec70b0f37018b6ee2c7a8e44628aa199062c567ce942",
+    "size": 26416383
   },
   "old": {
-    "version": "2.4.0",
-    "url": "https://raw.githubusercontent.com/basitalikhatri98/parda-releases/main/Parda_Old_TV_2.4.0.apk",
-    "sha256": "8c5d012a26991dfccb17ea03b704074c3fe1239e49cd2111d791927b47cdae15",
-    "size": 614007
+    "version": "2.4.1",
+    "url": "https://raw.githubusercontent.com/basitalikhatri98/parda-releases/main/Parda_Old_TV_2.4.1.apk",
+    "sha256": "57f1e93a029c72bb571e69c209cf455f4187757a535cb39e28b41f19c237b076",
+    "size": 614006
   }
 }
